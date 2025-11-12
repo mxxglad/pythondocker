@@ -1,0 +1,4 @@
+Hladkyi/Lib/
+Hladkyi/Scripts/
+*.pyc
+__pycache__/
